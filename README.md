@@ -1,4 +1,4 @@
-# Custom Nautilus Icons
+# Custom Adwaita Folder Icons
 
 A set of custom icons designed for Gnome Files (aka Nautilus).
 
@@ -11,11 +11,10 @@ A set of custom icons designed for Gnome Files (aka Nautilus).
 ## Installation and Usage
 
 1. Clone the repository or download the icons folder:
-   ```bash
-   git clone https://github.com/nsrbzkrt/Custom-Nautilus-Icons.git
-
+   ```
+   git clone https://github.com/nsrbzkrt/more-folder-icons.git
+   ```
 2. In Nautilus, right-click the target folder or file and select Properties.
-3. Click the current icon thumbnail in the top-left corner and select your desired icon file.
+3. Click the current icon thumbnail in the top-left corner and select your folder icon.
 
-Note: You can reach out to me for ideas about this project, find me here:
-https://nsrbzkrt.dev/contact
+Note: You can reach out and [contact](https://nsrbzkrt.dev/contact) me for more icons / ideas.
