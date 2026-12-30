@@ -17,4 +17,5 @@ A set of custom Adwaita folder icons (or gnome files as they use the icons on de
 
 ### Notes
 Not inspired from anyone or something, i just felt like doing it.
+
 You can reach out and [contact](https://nsrbzkrt.dev/contact) me for more icons / ideas.
