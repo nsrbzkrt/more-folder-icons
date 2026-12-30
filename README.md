@@ -1,8 +1,6 @@
 # Custom Adwaita Folder Icons
 
-A set of custom icons designed for Gnome Files (aka Nautilus).
-
-(will be updating regularly, also check note on the bottom)
+A set of custom Adwaita folder icons (or gnome files as they use the icons on default).
 
 ## Preview
 
